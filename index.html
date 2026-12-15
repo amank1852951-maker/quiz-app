@@ -14,7 +14,7 @@ body::before,body::after{content:"";position:fixed;border-radius:50%;filter:blur
 body::before{width:240px;height:240px;background:#7c3aed;top:-60px;left:-60px}
 body::after{width:220px;height:220px;background:#22d3ee;bottom:-50px;right:-50px;animation-delay:-4s}
 @keyframes fl{50%{transform:translate(30px,-40px) scale(1.15)}}
-main{max-width:560px;margin:0 auto;padding:16px;animation:in .5s ease}
+main{max-width:560px;margin:0 auto;padding:16px}
 @keyframes in{from{opacity:0;transform:translateY(12px)}}
 h1{font-size:1.5rem;margin:8px 0 16px;text-align:center;background:linear-gradient(90deg,#ffc83d,#fff,#ffc83d);background-size:200% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sh 3s linear infinite}
 @keyframes sh{to{background-position:200% center}}
@@ -65,6 +65,7 @@ footer a{color:#ffc83d;text-decoration:none}
 <main id="app"></main>
 <footer class="mu">Developer: <b>ABHI_SARKAR_</b><br><a href='https://www.instagram.com/pritam_here_10' target='_blank' rel='noopener'>Instagram</a></footer>
 <script>
+window.onerror=function(m,u,l){var a=document.getElementById('app');if(a)a.innerHTML="<div class='card'><b>⚠️ त्रुटि</b><p class='mu'>"+m+" (लाइन "+l+")</p></div>"};
 var D={"कक्षा 10":{"हिंदी":[["'सूर्य' का पर्यायवाची शब्द कौन-सा है?",["दिनकर","चंद्र","सागर","पवन"],0],["'गोदान' उपन्यास के लेखक कौन हैं?",["जयशंकर प्रसाद","प्रेमचंद","निराला","महादेवी वर्मा"],1],["'सत्य' का विलोम शब्द क्या है?",["सच","यथार्थ","असत्य","सत्यता"],2],["कबीरदास किस काल के कवि हैं?",["आदिकाल","भक्तिकाल","रीतिकाल","आधुनिक काल"],1],["'श्रम विभाजन और जाति प्रथा' पाठ के लेखक कौन हैं?",["भीमराव अंबेडकर","महात्मा गांधी","रामविलास शर्मा","अमरकांत"],0,"गद्य (गोधूलि)"],["'नाखून क्यों बढ़ते 
 हैं' के लेखक कौन हैं?",["नलिन विलोचन शर्मा","हजारी प्रसाद द्विवेदी","गुणाकर मुले","मैक्स मूलर"],1,"गद्य (गोधूलि)"],["'नौबतखाने में इबादत' किसके जीवन पर आधारित है?",["उस्ताद बिस्मिल्ला खाँ","पंडित रविशंकर","बिरजू महाराज","तानसेन"],0,"गद्य (गोधूलि)"],["'बहादुर' कहानी के लेखक कौन हैं?",["उदय प्रकाश","अशोक वाजपेयी","अमरकांत","प्रेमचंद"],2,"गद्य (गोधूलि)"],["'राम बिनु बिरथे जगि जनमा' के रचयिता कौन हैं?",["गुरु नानक","कबीर","रसखान","घनानंद"],0,"पद्य (गोधूलि)"],["'जनतंत्र का जन्म' कविता के कवि कौन 
 हैं?",["सुमित्रानंदन पंत","रामधारी सिंह 'दिनकर'","अज्ञेय","कुँवर नारायण"],1,"पद्य (गोधूलि)"],["'हिरोशिमा' कविता के कवि कौन हैं?",["अज्ञेय","दिनकर","पंत","अनामिका"],0,"पद्य (गोधूलि)"],["'प्रेम-अयनि श्री राधिका' के कवि कौन हैं?",["घनानंद","रसखान","सूरदास","गुरु नानक"],1,"पद्य (गोधूलि)"]],"विज्ञान":[["जल का रासायनिक सूत्र क्या है?",["CO₂","H₂O","O₂","NaCl"],1],["मानव हृदय में कितने कक्ष होते हैं?",["2","3","4","5"],2],["विद्युत धारा का SI मात्रक क्या है?",["वोल्ट","ओम","ऐम्पियर","वाट"],2],["प्रकाश 
